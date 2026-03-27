@@ -1,0 +1,14 @@
+public class array {
+    public static void main(String[] args){
+        int arr[]={1,2,3,4,5};
+        String[] name={"Alice", "Bob", "Charlie"};
+
+        for(int i=0;i<name.length;i++){
+            System.out.println(name[i] + " " + i);
+
+        }
+
+        }
+    }
+    
+
